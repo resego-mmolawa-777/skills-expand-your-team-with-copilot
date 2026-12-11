@@ -32,6 +32,17 @@ def init_database():
 
 # Initial database if empty
 initial_activities = {
+        "Manga Maniacs": {
+        "description": "Step into the worlds of Japanese manga! Meet bold heroes, epic battles and unforgettable stories. Share your favourite series and find your next one.",
+        "schedule": "Tuesdays, 5:00 PM - 6:00 PM",
+        "schedule_details": {
+            "days": ["Tuesday"],
+            "start_time": "17:00",
+            "end_time": "18:00"
+        },
+        "max_participants": 25,
+        "participants": []
+    },
     "Chess Club": {
         "description": "Learn strategies and compete in chess tournaments",
         "schedule": "Mondays and Fridays, 3:15 PM - 4:45 PM",
